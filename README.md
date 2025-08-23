@@ -1,4 +1,14 @@
-## Hi there 👋
+## Hi there👋, my name is Max Carmona
+
+🔭 I’m currently working on creating a new club at school
+🌱 I’m currently learning how to train my brain to be more focused and stay on task
+👯 I’m looking to collaborate on fun and engaging school projects or club ideas
+🤔 I’m looking for help with staying organized and managing my time better
+💬 Ask me about Star Wars — I could talk about it for hours!
+📫 How to reach me: mcarmona17@cps.edu
+
+😄 Pronouns: he/him
+⚡ Fun fact: I like Batman — he's the best because he doesn't need any powers!
 
 <!--
 **mcarmona13/mcarmona13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
